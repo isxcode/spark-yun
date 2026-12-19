@@ -1,4 +1,4 @@
-# 至轻云-轻量级智能数据平台
+# 至轻云-新一代数据智能平台
 
 [![Docker Pulls](https://img.shields.io/docker/pulls/isxcode/zhiqingyun)](https://hub.docker.com/r/isxcode/zhiqingyun)
 [![build](https://github.com/isxcode/spark-yun/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/isxcode/spark-yun/actions/workflows/build.yml)
@@ -26,7 +26,7 @@
     </tr>
     <tr>
         <td>友情推荐</td>
-        <td><a href="https://zhishuyun.isxcode.com">[至数云] - 轻量级智能应用平台</a></td>
+        <td><a href="https://zhishuyun.isxcode.com">[至数云] - 新一代应用智能平台</a></td>
     </tr>
     <tr>
         <td>关键词</td>
@@ -36,7 +36,7 @@
 
 ### 产品介绍
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;至轻云是一款企业级、智能化数据中心。一键部署，开箱即用。可快速实现大数据计算、数据规划、数据研发、数据监控、数据治理、数据安全、数据资产、数据服务、数据应用等功能，助力企业构建新一代智慧数据中心。
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;至轻云是一款企业级、智能化数据平台。一键部署，开箱即用。可智能化实现数据开发、数据治理、数据监控、数据安全、数据运维、数据资产、数据服务、数据应用等功能，助力企业构建新一代数据智能平台。
 
 ### 功能列表「开源免费」
 
@@ -53,7 +53,7 @@
 
 | 模块     | 功能                                                                           |
 | :------- | :----------------------------------------------------------------------------- |
-| 至轻智能 | 智能问数、提示词管理、MCP开放                                                  |
+| 至轻智能 | 智能问数、知识库、MCP开放                                                  |
 | 资源管理 | 计算集群、数据来源、计算容器、应用连接、存储资源、文件资源                     |
 | 业务规划 | 数据分层、数据架构、业务术语                                         |
 | 数据定义 | 字典代码、字段标准、数据标准、数据指标、数据标签                                         |
