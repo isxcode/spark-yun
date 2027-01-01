@@ -13,7 +13,8 @@ readonly FLINK_VERSION="1.18.1"
 readonly FLINK_MIN_FILE="flink-${FLINK_VERSION}-bin-scala_2.12.tgz"
 
 # 路径配置
-readonly BASE_PATH=$(cd "$(dirname "$0")" && pwd)
+readonly BASE_PATH
+BASE_PATH=$(cd "$(dirname "$0")" && pwd)
 readonly TMP_DIR="${BASE_PATH}/resources/tmp"
 readonly SPARK_MIN_DIR="${BASE_PATH}/spark-yun-dist/spark-min"
 readonly FLINK_MIN_DIR="${BASE_PATH}/spark-yun-dist/flink-min"
